@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { projects } from "@/lib/site";
@@ -38,6 +39,7 @@ export default function Work() {
               transition={{ duration: 0.5, delay: i * 0.07 }}
               className="group relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-ink-900/80 to-ink-950 p-7 transition-all hover:border-white/20"
             >
+              <Link href="/#contact" aria-label={`Inquire about ${p.title}`} className="absolute inset-0 z-10" />
               {/* Number watermark */}
               <span className="pointer-events-none absolute -right-2 -top-6 select-none font-display text-[120px] font-semibold leading-none text-white/[0.03]">
                 0{i + 1}
@@ -78,7 +80,7 @@ export default function Work() {
 
                 <div className="mt-6 flex items-center gap-2 text-sm text-slate-300 transition group-hover:text-white">
                   <span className="border-b border-white/10 pb-0.5 transition group-hover:border-white/40">
-                    Read the story
+                    Talk to us about something similar
                   </span>
                   <ArrowUpRight className="h-4 w-4 transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </div>

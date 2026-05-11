@@ -8,11 +8,18 @@ import { stats } from "@/lib/site";
 export default function Hero() {
   return (
     <section className="relative isolate overflow-hidden pt-28 pb-24 sm:pt-36 sm:pb-32">
-      {/* Animated blobs */}
+      {/* Generated hero background image */}
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 -z-10 bg-cover bg-center opacity-80 mask-fade-b"
+        style={{ backgroundImage: "url(/bg-hero.svg)" }}
+      />
+
+      {/* Animated blobs on top of the image for depth */}
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
-        <div className="absolute left-[8%] top-[12%] h-72 w-72 rounded-full bg-brand-500/30 blur-3xl animate-blob" />
+        <div className="absolute left-[8%] top-[12%] h-72 w-72 rounded-full bg-brand-500/20 blur-3xl animate-blob" />
         <div
-          className="absolute right-[6%] top-[22%] h-80 w-80 rounded-full bg-accent-500/25 blur-3xl animate-blob"
+          className="absolute right-[6%] top-[22%] h-80 w-80 rounded-full bg-accent-500/20 blur-3xl animate-blob"
           style={{ animationDelay: "-6s" }}
         />
         <div
@@ -20,9 +27,6 @@ export default function Hero() {
           style={{ animationDelay: "-12s" }}
         />
       </div>
-
-      {/* Grid background */}
-      <div aria-hidden className="absolute inset-0 -z-10 grid-bg" />
 
       <div className="container-x">
         <motion.div

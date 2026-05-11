@@ -54,6 +54,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/blog" className="hover:text-white">
+                  Blog
+                </Link>
+              </li>
+              <li>
                 <Link href="/#process" className="hover:text-white">
                   Process
                 </Link>
@@ -71,10 +76,10 @@ export default function Footer() {
               Services
             </p>
             <ul className="space-y-3 text-sm text-slate-300">
-              <li>AI Development</li>
-              <li>Web Development</li>
-              <li>Product Engineering</li>
-              <li>Cloud & DevOps</li>
+              <li>AI & Automation</li>
+              <li>Web & Product</li>
+              <li>Cloud & Platform</li>
+              <li>Design & Strategy</li>
             </ul>
           </div>
 
